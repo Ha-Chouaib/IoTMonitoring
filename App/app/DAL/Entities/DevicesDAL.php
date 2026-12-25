@@ -8,31 +8,6 @@ function deviceConnection(): \mysqli
     mysqli_set_charset($db, 'utf8mb4');
     return $db;
 }
-function deviceFilter(string $search, int $stateId): array
-{
-    $conditions = [];
-    $types = '';
-    $params = [];
-
-    if ($search !== '') {
-        $conditions[] = 'D.Name LIKE ?';
-        $types .= 's';
-        $params[] = '%' . $search . '%';
-    }
-
-    if ($stateId > 0) {
-        $conditions[] = 'D.StateId = ?';
-        $types .= 'i';$params[] = $stateId;
-    }
-
-    $where = '';
-
-    if (!empty($conditions)) {
-        $where = 'WHERE ' . implode(' AND ', $conditions);
-    }
-
-    return [$where, $types, $params];
-}
 function getDevices(string $search = '', int  $stateId = 0, int $limit = 10, int $offset = 0): array
 {
    

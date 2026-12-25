@@ -38,20 +38,20 @@
                     sm:grid-cols-2 xl:grid-cols-4">
 
 
-            <div class="rounded-2xl border border-blue-100
+            <div class="rounded-2xl border border-black
                         bg-white p-6 shadow-sm
                         transition hover:shadow-md">
 
                 <div class="mb-4 flex items-center justify-between">
 
-                    <span class="rounded-xl bg-blue-100
-                                 px-3 py-2 text-blue-700">
+                    <span class="rounded-xl bg-black
+                                 px-3 py-2 text-white">
                         Total
                     </span>
 
                 </div>
 
-                <p class="text-sm font-medium text-slate-500">
+                <p class="text-sm font-bold text-slate-500">
                     Total Devices
                 </p>
 
@@ -70,7 +70,7 @@
                             transition hover:shadow-md">
 
                     <div class="mb-4 flex items-center gap-2">
-                        <span class="text-sm font-semibold text-slate-600">
+                        <span class="text-sm font-bold text-slate-600">
                             Device Status
                         </span>
 
@@ -80,7 +80,7 @@
                         <?= htmlspecialchars($kpi["Status"]) ?>
                     </p>
 
-                    <p class="mt-2 text-4xl font-bold text-green-600">
+                    <p class="mt-2 text-4xl font-bold text-black">
                         <?= htmlspecialchars((string)$kpi["DeviceCount"]) ?>
                     </p>
 
@@ -113,8 +113,8 @@
 
             </div>
 
-            <span class="rounded-full bg-purple-100
-                         px-3 py-1 text-sm font-medium text-purple-700">
+            <span class="rounded-full bg-black
+                         px-3 py-1 text-sm font-medium text-white">
 
                 <?= count($locations) ?> locations
 
@@ -138,8 +138,8 @@
 
                     <div class="flex h-11 w-11 shrink-0
                                 items-center justify-center
-                                rounded-xl bg-purple-100
-                                text-purple-700">
+                                rounded-xl
+                                text-black">
 
                         <svg xmlns="http://www.w3.org/2000/svg"
                              class="h-6 w-6"
@@ -167,7 +167,7 @@
                         </p>
 
                         <p class="text-xs text-slate-500">
-                            Registered location
+                            <?=htmlspecialchars($loc["Address"]) ?>
                         </p>
 
                     </div>
