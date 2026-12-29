@@ -42,7 +42,7 @@ function addNewDevice(string $name, string $SerialNumber,int $StateId,int $Locat
         if(!$statment) throw new Exception("connot connect the database");
 
         mysqli_stmt_bind_param($statment,"ssii",$name,$SerialNumber,$StateId,$LocationId );
-        $newId = mysqli_stmt_execute($statment);
+        $newId = mysqli_stmt_insert_id($statment);
 
         if(!$newId) throw new Exception("No Result returned Operation failed");
 

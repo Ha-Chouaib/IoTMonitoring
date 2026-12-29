@@ -16,6 +16,4 @@ try{
 }catch(Exception $e)
 {
     $error = 'Something went wrong. Check the PHP error log.'.$e->getMessage();
-}finally{
-
 }

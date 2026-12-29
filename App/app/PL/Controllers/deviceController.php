@@ -73,7 +73,7 @@ try {
 
         elseif ($action === 'create' || $action === 'edit') {
 
-            foreach ($values as $key => $unused) {
+            foreach ($values as $key => $val) {
 
                 $values[$key] = is_string($_POST[$key] ?? null) ? trim($_POST[$key]) : '';
             }
